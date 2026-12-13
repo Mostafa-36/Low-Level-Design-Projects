@@ -119,6 +119,24 @@ An Amazon Locker service design that models order placement, locker location sel
 
 ---
 
+### 🥤 Vending Machine
+
+🔗 **[View Project](https://github.com/Mostafa-36/Vending-Machine)**
+
+A Vending Machine system design that models product selection, cash insertion, payment validation, product dispensing, change handling, and administrative product management.
+
+**Key Concepts:**
+
+- Requirements and Use Case Modeling
+- Object-Oriented Design
+- State Design Pattern
+- FIFO-Based Product Management
+- State Transitions and Payment Processing
+- UML Class, Sequence, and State Machine Diagrams
+- Engineering Decisions and Design Trade-offs
+
+---
+
 ## 📌 Repository Goals
 
 The goals of this repository are to:

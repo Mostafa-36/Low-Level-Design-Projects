@@ -136,6 +136,22 @@ A Vending Machine system design that models product selection, cash insertion, p
 - Engineering Decisions and Design Trade-offs
 
 ---
+☕ Java Multithreading Lab
+
+🔗 **[View Project](https://github.com/Mostafa-36/Java-Multithreading-Lab)**
+
+A collection of practical Java projects and coding challenges focused on Multithreading and Concurrency, exploring thread creation, task distribution, synchronization, and solving common concurrency problems through hands-on implementations.
+
+Key Concepts:
+
+Java Thread Creation and Management
+Multithreading and Concurrent Execution
+Thread Synchronization and Thread Safety
+Shared Resources and Data Management
+Race Conditions and Concurrency Problems
+Thread Communication and Coordination
+Parallel Task Execution
+Practical Coding Challenges and Problem Solving
 
 ## 📌 Repository Goals
 

@@ -136,7 +136,8 @@ A Vending Machine system design that models product selection, cash insertion, p
 - Engineering Decisions and Design Trade-offs
 
 ---
-☕ Java Multithreading Lab
+
+### ☕ Java Multithreading Lab
 
 🔗 **[View Project](https://github.com/Mostafa-36/Java-Multithreading-Lab)**
 

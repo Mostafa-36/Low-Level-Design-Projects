@@ -153,6 +153,7 @@ Thread Communication and Coordination
 Parallel Task Execution
 Practical Coding Challenges and Problem Solving
 
+---
 ## 📌 Repository Goals
 
 The goals of this repository are to:
